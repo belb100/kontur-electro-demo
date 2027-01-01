@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0f12">
+  <title>Контур Электро — электромонтаж в Красноярске</title>
+  <meta name="description" content="Электромонтаж в квартирах, частных домах и офисах Красноярска и пригорода. Бесплатный выезд на оценку, смета и договор.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body id="top">
+  <header><div class="wrap bar">
+    <a class="brand" href="#top"></a>
+    <nav id="menu" aria-label="Основная навигация"></nav>
+    <a class="number" data-phone></a>
+    <button class="btn outline" data-request>Вызвать мастера</button>
+    <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div></header>
+  <main>
+    <section class="hero">
+      <div class="wrap intro">
+        <div class="lead">
+          <div class="eyebrow" id="location"></div>
+          <h1 id="headline"></h1>
+          <p id="subtitle"></p>
+          <ul id="badges"></ul>
+          <div class="actions"></div>
+        </div>
+        <div id="drawing" aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="stats" aria-label="О бригаде"><div class="wrap grid4" id="facts"></div></section>
+    <section class="wrap section" id="services">
+      <div class="eyebrow">01 / Услуги</div>
+      <h2>Электромонтажные работы</h2>
+      <div id="catalog"></div>
+    </section>
+    <section class="wrap business" id="business">
+      <div><div class="eyebrow">02 / Для бизнеса</div>
+      <h2 id="businessTitle"></h2></div>
+      <div><p id="businessText"></p><button class="btn primary" data-request id="businessBtn">Обсудить объект</button></div>
+    </section>
+    <section class="wrap section" id="projects">
+      <div class="eyebrow">03 / Проекты</div><h2>Примеры задач</h2>
+      <div id="cards"></div>
+    </section>
+    <section class="wrap section" id="process">
+      <div class="eyebrow">04 / Этапы</div><h2>Как мы работаем</h2>
+      <div class="grid4" id="steps"></div>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="wrap">
+      <div class="contact">
+        <div><div class="eyebrow">05 / Контакты</div>
+          <div class="call"><a data-phone></a><button class="copy" aria-label="Скопировать номер" title="Скопировать номер"></button></div>
+          <p id="hours"></p>
+        </div>
+        <div><p id="area"></p><div class="actions"></div></div>
+      </div>
+      <div class="bottom"><a class="brand" href="#top"></a><small id="status"></small><a href="#top">Наверх ↑</a></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="modalTitle">
+    <button class="close" aria-label="Закрыть">×</button>
+    <form>
+      <div class="eyebrow">Заявка на выезд</div>
+      <h2 id="modalTitle">Вызвать мастера</h2>
+      <label>Услуга<select name="service"></select></label>
+      <label>Ваше имя<input name="client" autocomplete="name" maxlength="70" required pattern=".*\S.*"></label>
+      <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" maxlength="24" required></label>
+      <label>Как отправить заявку<select name="channel"><option>WhatsApp</option><option>Telegram</option><option>MAX</option></select></label>
+      <p class="hint" aria-live="polite"></p>
+      <button class="btn primary submit">Подготовить заявку</button>
+    </form>
+    <section id="ready" hidden>
+      <div class="eyebrow">Заявка подготовлена</div><h2>Осталось отправить</h2>
+      <textarea aria-label="Текст заявки" rows="6" readonly></textarea>
+      <p class="hint"></p>
+      <button class="btn outline" id="copyText">Скопировать текст</button>
+      <a class="btn primary" id="send" target="_blank" rel="noopener"></a>
+      <button id="back">Изменить заявку</button>
+    </section>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Для просмотра сайта включите JavaScript.</noscript>
+</body>
+</html>
